@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<body style="background-color: white;">
+<style>
+ 
+	@font-face
+#wrapper {
+min-width: 375px;
+max-width: 1200px;
+margin-left: auto;
+margin-right: auto;    
+}
+
+header {
+	display: flex;
+	justify-content: flex-end;
+	height: 100px;
+	margin-bottom: 10px;
+	background-color: darkseagreen;
+	margin-bottom: 10px;
+	font-size: 55pt;
+    }     
+    
+nav {
+        background-color: lightcyan;
+        margin-bottom: 10px; 
+    }
+    
+main {
+        background-color: darkseagreen;
+        margin-bottom: 10px; 
+		padding: 40px 0;
+    } 
+    
+article {
+        background-color: darkseagreen;
+        margin-bottom: 10px; 
+
+    }
+    
+footer {
+        background-color: darkseagreen;
+    }    
+    
+p {
+  font-size: 110%;
+  line-height: 125%;
+  color: lightgoldenrodyellow;
+  font-family: Helvetica;
+  padding: 15px 20px; /* vertical | horizontal padding */
+}
+blockquote {
+        font-size: 133%;
+        line-height: 143%;
+    }    
+    
+h4 {
+  color: lightgoldenrodyellow;
+  font-family: Helvetica, Arial, sans-serif;
+  padding: 10px 20px;  /* space inside the box: 10px top/bottom, 20px left/right */
+  margin: 0;           /* optional: remove default outside spacing */
+}
+h2 {
+		color: lightgoldenrodyellow;
+		font-family: 'Reiher Headline';
+	}	
+	
+h1 {
+  margin-bottom: 10px; /* space below the h1 */
+  margin-top: 20px;
+  color: lightgoldenrodyellow;
+  font-family: 'Reiher Headline';
+}
+	
+figcaption {
+  color: lightgoldenrodyellow;  /* caption color */
+  font-size: 80%;               /* slightly smaller text */
+  font-family: Helvetica;
+	}
+    
+.topnav {
+  overflow: hidden;
+  background-color: darkseagreen;
+  font-family: Helvetica;
+  font-weight: bold; 
+} /* This was the code I borrowed from w3schools */
+
+.topnav a {
+  float: left;
+  display: block;
+  color: lightgoldenrodyellow;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+  font-family: Helvetica;
+  font-weight: bold; 
+}
+
+.topnav a:hover {
+  background-color: lightgoldenrodyellow;
+  color: darkseagreen;
+  font-family: Helvetica;
+  font-weight: bold; 
+}
+
+.topnav a.active {
+  background-color: darkseagreen;
+  color: lightgoldenrodyellow;
+  font-family: Helvetica;
+  font-weight: bold; 
+}
+
+	.topnav a.active:hover {
+  background-color: lightgoldenrodyellow;
+  color: darkseagreen;
+  font-family: Helvetica;
+  font-style: italic;
+  font-weight: bold; 
+}
+.topnav .icon {
+  display: none;
+  font-family: Helvetica;
+  font-style: italic;
+  font-weight: bold; 
+}
+#wrapper header {
+}
+header {
+}
+
+@media screen and (max-width: 784px) { /* This was the code I borrowed from w3schools */
+  .topnav a:not(:first-child) {display: none;}
+  .topnav a.icon {
+    float: right;
+    display: block;
+  }
+}
+
+@media screen and (max-width: 784px) { /* This was the code I borrowed from w3schools */
+  .topnav.responsive {position: relative;}
+  .topnav.responsive .icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+  .topnav.responsive a {
+    float: none;
+    display: block;
+    text-align: left;
+  }
+}
+    
+@media screen and (min-width:784px){ /* This is where I'll put most of the responsive rules we've covered weeks 1-4 */
+}
+
+.content-wrapper {
+  display: flex;
+  align-items: flex-start; /* keeps tops aligned */
+  gap: 30px; /* space between the two boxes */
+}
+
+/* Image box */
+.image-box {
+  background-color: darkseagreen;
+  padding: 20px;
+}
+
+/* Image sizing */
+.image-box img {
+  width: 500px;
+  display: block;
+}
+
+/* Text box */
+.text-box {
+  background-color: darkseagreen;
+  padding: 20px;
+  max-width: 600px;
+  line-height: 1.6;
+}
+</style>
+</head>
+<body>
+
+<div id="wrapper">
+<header><img src="link-e/DesignHistorylogo.png" style="margin-top: 20px;"/></header>
+<nav class="topnav" id="myTopnav">
+  <a href="index.html" class="active">Home</a>
+  <a href="about.html">About</a>
+  <a href="additionalreading.html">Additional Reading</a>
+  <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+    <i class="fa fa-bars"></i>
+  </a>
+  </nav>
+    
+<div class="content-wrapper">
+  <main class="image-box">
+	 <figure>
+    <img src="link-e/LongMartin.jpg" width="800px" alt="Martin Venezky" style="display: block; margin-bottom: 10px;">
+		 <figcaption>Venezky, Martin &amp; Appetite Engineers. <em>AIGA Student Portfolio Review poster.</em> 2015, SFMOMA Collection.</figcaption>
+	  </figure>
+  </main>
+
+  <article class="text-box">
+	  <h2>More about Venezky:</h2>
+	  <p>
+  Official site for Martin Venezky:<br>
+  Venezky, Martin. "Martin Venezky." Martin Venezky, 2021. 
+	  <a href="https://www.martinvenezky.com/">
+	  https://www.martinvenezky.com/</a>
+	</p>
+	<p>
+  Venezky's Behance Profile:<br>
+  Venezky, Martin. "Martin Venezky." Behance, Jan. 13, 2011. 
+		<a href="https://www.behance.net/appetiteengineers?locale=en_US">
+		https://www.behance.net/appetiteengineers?locale=en_US</a>
+	  </p>
+	 <p>
+	Interview with Venezky:<br>
+	VanderLans, Rudy. "Martin Venezky Interview Rudy VanderLans 2023." AIGA San Francisco, Jan. - Feb. 2023.
+		<a href=https://aigasf.org/martin-venezky-interview-rudy-vanderlans-2023/>
+		 https://aigasf.org/martin-venezky-interview-rudy-vanderlans-2023/</a>
+	  </p> 
+	 <p>
+    SFMOMA. "Martin Venezky." SFMOMA, Jan. 29, 2026. 
+		<a href="https://www.sfmoma.org/artist/Martin_Venezky/"> 
+			https://www.sfmoma.org/artist/Martin_Venezky/</a>
+	  </p>
+	  <p>
+  Fu, Florence. "This just in: Martin Venezky." Letterform Archive, Oct. 1, 2018. 
+		  <a href="https://letterformarchive.org/news/martin-venezky/">https://letterformarchive.org/news/martin-venezky/</a>
+	  </p>
+	</article>
+	
+    </div>
+  </main>
+<footer>
+    <h4>ASGN-E, Shinji Hoover</h4>
+  </footer>
+
+</div><!-- This ends the "wrapper"-->
+
+<script>
+function myFunction() {
+  var x = document.getElementById("myTopnav");
+  if (x.className === "topnav") {
+    x.className += " responsive";
+  } else {
+    x.className = "topnav";
+  }
+}
+</script>
+
+</body>
+</html>
